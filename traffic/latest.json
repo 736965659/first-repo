@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:31:34+08:00",
+  "updatedAt": "2026-12-29T13:37:17+08:00",
   "generatedBy": "sync_traffic.py",
   "days": [
     {
@@ -13,6 +13,7 @@
           "read": null,
           "cum": 11806,
           "status": "unknown",
+          "revenueCum": 6.53,
           "prevRead": 1079
         },
         {
@@ -22,6 +23,7 @@
           "read": null,
           "cum": 1696,
           "status": "unknown",
+          "revenueCum": 0.0,
           "prevRead": 22
         },
         {
@@ -39,7 +41,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -96,7 +99,9 @@
           "account": "任性的拿铁",
           "read": 1079,
           "cum": 11806,
-          "status": "ok"
+          "status": "ok",
+          "revenue": 3.6,
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -104,7 +109,9 @@
           "account": "杏任奶茶",
           "read": 22,
           "cum": 1696,
-          "status": "ok"
+          "status": "ok",
+          "revenue": 0.0,
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -120,7 +127,9 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenue": 0.0,
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -176,7 +185,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -184,7 +194,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -201,7 +212,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -257,7 +269,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -265,7 +278,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -282,7 +296,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -338,7 +353,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -346,7 +362,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -363,7 +380,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -418,7 +436,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -426,7 +445,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -442,7 +462,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -498,7 +519,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -506,7 +528,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -522,7 +545,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -577,7 +601,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -585,7 +610,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -601,7 +627,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -656,7 +683,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -664,7 +692,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -680,7 +709,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -735,7 +765,8 @@
           "account": "任性的拿铁",
           "read": null,
           "cum": 11806,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 6.53
         },
         {
           "key": "百家号",
@@ -743,7 +774,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 1696,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "搜狐号",
@@ -759,7 +791,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -817,6 +850,7 @@
           "read": 8,
           "cum": 11806,
           "status": "ok",
+          "revenueCum": 6.53,
           "prevRead": 8
         },
         {
@@ -826,6 +860,7 @@
           "read": 60,
           "cum": 1696,
           "status": "ok",
+          "revenueCum": 0.0,
           "prevRead": 60
         },
         {
@@ -842,7 +877,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -900,6 +936,7 @@
           "read": 8,
           "cum": 11806,
           "status": "ok",
+          "revenueCum": 6.53,
           "prevRead": 13
         },
         {
@@ -909,6 +946,7 @@
           "read": 60,
           "cum": 1696,
           "status": "ok",
+          "revenueCum": 0.0,
           "prevRead": 217
         },
         {
@@ -925,7 +963,8 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": 0,
-          "status": "unknown"
+          "status": "unknown",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -984,6 +1023,7 @@
           "read": 13,
           "cum": 11806,
           "status": "ok",
+          "revenueCum": 6.53,
           "prevRead": 5
         },
         {
@@ -993,6 +1033,7 @@
           "read": 217,
           "cum": 1696,
           "status": "ok",
+          "revenueCum": 0.0,
           "prevRead": 433
         },
         {
@@ -1010,7 +1051,8 @@
           "account": "杏任奶茶",
           "read": 0,
           "cum": 0,
-          "status": "warn"
+          "status": "warn",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
@@ -1069,6 +1111,7 @@
           "read": 5,
           "cum": 11806,
           "status": "ok",
+          "revenueCum": 6.53,
           "prevRead": 359
         },
         {
@@ -1078,6 +1121,7 @@
           "read": 433,
           "cum": 1696,
           "status": "ok",
+          "revenueCum": 0.0,
           "prevRead": 169
         },
         {
@@ -1095,7 +1139,8 @@
           "account": "杏任奶茶",
           "read": 0,
           "cum": 0,
-          "status": "warn"
+          "status": "warn",
+          "revenueCum": 0.0
         },
         {
           "key": "网易号",
