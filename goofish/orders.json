@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29T19:34:59+08:00",
+  "generatedBy": "export_public_json.py",
+  "summary": {
+    "orderCount": 1,
+    "listingCount": 6,
+    "aftersaleCount": 0,
+    "pendingActionCount": 1,
+    "stages": {
+      "purchased_waiting": 1
+    }
+  },
+  "orders": [
+    {
+      "stage": "purchased_waiting",
+      "stageLabel": "已代拍·待货源发货",
+      "title": "花朵扩香石车载出风口石膏香薰（粉色茉莉花款·送精油）",
+      "date": "2026-12-29",
+      "price": 9.9,
+      "cost": 4.9,
+      "freight": 0.0,
+      "refProfit": 4.94,
+      "logistics": "已付款·待货源发货（快递单号待回填）",
+      "aftersale": "无",
+      "nextAction": "盯货源发货；商家出快递单号后回填台账，再回闲鱼填物流发货"
+    }
+  ],
+  "listings": [
+    {
+      "title": "古风剑客合金小人 斗笠武侠工位桌面摆件 鱼缸造景茶台车载装饰",
+      "price": 6.55,
+      "cost": 4.8,
+      "logistics": "待咨询（未成交，未发货）",
+      "aftersale": "无售后"
+    },
+    {
+      "title": "3D滚珠迷宫魔方走珠闯关 儿童益智对战PK专注力逻辑思维智力球",
+      "price": 13.9,
+      "cost": 10.7,
+      "logistics": "已上架待出单",
+      "aftersale": ""
+    },
+    {
+      "title": "陶瓷星星人转转摆件 可旋转 车载桌面中控台装饰 创意治愈小摆件",
+      "price": 6.9,
+      "cost": 5.29,
+      "logistics": "已上架待出单",
+      "aftersale": ""
+    },
+    {
+      "title": "卡通小动物树脂摆件 微景观DIY配件萌粒 2.8cm桌面车载装饰",
+      "price": 4.9,
+      "cost": 1.64,
+      "logistics": "已上架待出单",
+      "aftersale": ""
+    },
+    {
+      "title": "狗狗棉绳绳圈玩具 洁齿解闷防拆家 中小型犬耐咬磨牙拔河绳",
+      "price": 4.9,
+      "cost": 2.57,
+      "logistics": "已上架待出单",
+      "aftersale": ""
+    },
+    {
+      "title": "花朵扩香石车载出风口石膏香薰 精油持久留香车内装饰挂件",
+      "price": 9.9,
+      "cost": 4.9,
+      "logistics": "已上架待出单",
+      "aftersale": "无售后"
+    }
+  ]
+}
