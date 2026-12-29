@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:29:01+08:00",
+  "updatedAt": "2026-12-29T13:31:34+08:00",
   "generatedBy": "sync_traffic.py",
   "days": [
     {
@@ -95,7 +95,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": 1079,
-          "cum": 9364,
+          "cum": 11806,
           "status": "ok"
         },
         {
@@ -103,7 +103,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 22,
-          "cum": 1012,
+          "cum": 1696,
           "status": "ok"
         },
         {
@@ -153,7 +153,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -175,7 +175,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -183,7 +183,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -234,7 +234,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -256,7 +256,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -264,7 +264,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -315,7 +315,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -337,7 +337,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -345,7 +345,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -395,7 +395,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -417,7 +417,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -425,7 +425,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -475,7 +475,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -497,7 +497,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -505,7 +505,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -554,7 +554,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -576,7 +576,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -584,7 +584,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -633,7 +633,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -655,7 +655,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -663,7 +663,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -712,7 +712,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown"
         },
         {
@@ -734,7 +734,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": null,
-          "cum": 9364,
+          "cum": 11806,
           "status": "unknown"
         },
         {
@@ -742,7 +742,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1012,
+          "cum": 1696,
           "status": "unknown"
         },
         {
@@ -791,7 +791,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 247,
+          "cum": 2,
           "status": "unknown",
           "prevRead": 2
         },
@@ -815,7 +815,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": 8,
-          "cum": 9364,
+          "cum": 11806,
           "status": "ok",
           "prevRead": 8
         },
@@ -824,7 +824,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 60,
-          "cum": 1012,
+          "cum": 1696,
           "status": "ok",
           "prevRead": 60
         },
@@ -874,7 +874,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 2,
-          "cum": 247,
+          "cum": 2,
           "status": "ok",
           "prevRead": 2
         },
@@ -898,7 +898,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": 8,
-          "cum": 9356,
+          "cum": 11806,
           "status": "ok",
           "prevRead": 13
         },
@@ -907,7 +907,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 60,
-          "cum": 952,
+          "cum": 1696,
           "status": "ok",
           "prevRead": 217
         },
@@ -958,7 +958,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 2,
-          "cum": 255,
+          "cum": 2,
           "status": "ok",
           "prevRead": 5
         },
@@ -982,7 +982,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": 13,
-          "cum": 9343,
+          "cum": 11806,
           "status": "ok",
           "prevRead": 5
         },
@@ -991,7 +991,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 217,
-          "cum": 735,
+          "cum": 1696,
           "status": "ok",
           "prevRead": 433
         },
@@ -1043,7 +1043,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 5,
-          "cum": 253,
+          "cum": 2,
           "status": "ok",
           "prevRead": 44
         },
@@ -1067,7 +1067,7 @@
           "name": "今日头条",
           "account": "任性的拿铁",
           "read": 5,
-          "cum": 9338,
+          "cum": 11806,
           "status": "ok",
           "prevRead": 359
         },
@@ -1076,7 +1076,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 433,
-          "cum": 302,
+          "cum": 1696,
           "status": "ok",
           "prevRead": 169
         },
@@ -1128,7 +1128,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 44,
-          "cum": 248,
+          "cum": 2,
           "status": "ok",
           "prevRead": 46
         },
