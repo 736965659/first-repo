@@ -1,7 +1,27 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:34:59+08:00",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-29T19:47:44+08:00",
   "generatedBy": "export_public_json.py",
+  "platforms": [
+    {
+      "key": "xianyu",
+      "label": "闲鱼",
+      "seller_url": "https://seller.goofish.com/?site=COMMONPRO#/seller-trade/order-manage",
+      "im_url": "https://www.goofish.com/im"
+    },
+    {
+      "key": "douyin",
+      "label": "抖音橱窗",
+      "seller_url": "",
+      "im_url": ""
+    },
+    {
+      "key": "wechat",
+      "label": "视频号带货",
+      "seller_url": "",
+      "im_url": ""
+    }
+  ],
   "summary": {
     "orderCount": 1,
     "listingCount": 6,
@@ -9,10 +29,18 @@
     "pendingActionCount": 1,
     "stages": {
       "purchased_waiting": 1
+    },
+    "platformOrders": {
+      "xianyu": 1
+    },
+    "platformListings": {
+      "xianyu": 6
     }
   },
   "orders": [
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "stage": "purchased_waiting",
       "stageLabel": "已代拍·待货源发货",
       "title": "花朵扩香石车载出风口石膏香薰（粉色茉莉花款·送精油）",
@@ -28,6 +56,8 @@
   ],
   "listings": [
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "古风剑客合金小人 斗笠武侠工位桌面摆件 鱼缸造景茶台车载装饰",
       "price": 6.55,
       "cost": 4.8,
@@ -35,6 +65,8 @@
       "aftersale": "无售后"
     },
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "3D滚珠迷宫魔方走珠闯关 儿童益智对战PK专注力逻辑思维智力球",
       "price": 13.9,
       "cost": 10.7,
@@ -42,6 +74,8 @@
       "aftersale": ""
     },
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "陶瓷星星人转转摆件 可旋转 车载桌面中控台装饰 创意治愈小摆件",
       "price": 6.9,
       "cost": 5.29,
@@ -49,6 +83,8 @@
       "aftersale": ""
     },
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "卡通小动物树脂摆件 微景观DIY配件萌粒 2.8cm桌面车载装饰",
       "price": 4.9,
       "cost": 1.64,
@@ -56,6 +92,8 @@
       "aftersale": ""
     },
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "狗狗棉绳绳圈玩具 洁齿解闷防拆家 中小型犬耐咬磨牙拔河绳",
       "price": 4.9,
       "cost": 2.57,
@@ -63,6 +101,8 @@
       "aftersale": ""
     },
     {
+      "platform": "xianyu",
+      "platformLabel": "闲鱼",
       "title": "花朵扩香石车载出风口石膏香薰 精油持久留香车内装饰挂件",
       "price": 9.9,
       "cost": 4.9,
