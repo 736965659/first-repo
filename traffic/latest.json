@@ -1,8 +1,812 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:21:18+08:00",
+  "updatedAt": "2026-12-29T13:28:43+08:00",
   "generatedBy": "sync_traffic.py",
   "days": [
+    {
+      "date": "2026-12-29",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 2442,
+          "cum": 11806,
+          "status": "ok",
+          "prevRead": 1079
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 684,
+          "cum": 1696,
+          "status": "ok",
+          "prevRead": 22
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 0
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "fail",
+          "note": "需登录"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 136
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 2,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-28",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 1079,
+          "cum": 9364,
+          "status": "ok"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 22,
+          "cum": 1012,
+          "status": "ok"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": 0,
+          "cum": null,
+          "status": "warn"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 136,
+          "cum": null,
+          "status": "ok",
+          "prevRead": 2
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-27",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 0
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 3
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 2,
+          "cum": null,
+          "status": "ok",
+          "prevRead": 3
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-26",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 3,
+          "cum": null,
+          "status": "ok",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 3,
+          "cum": null,
+          "status": "ok",
+          "prevRead": 316
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-25",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 316,
+          "cum": null,
+          "status": "ok"
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-24",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": 0,
+          "cum": null,
+          "status": "warn"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 273
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-23",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": 273,
+          "cum": null,
+          "status": "ok"
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-22",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-21",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn"
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "date": "2026-12-20",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 9364,
+          "status": "warn"
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1012,
+          "status": "warn"
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn"
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 247,
+          "status": "warn",
+          "prevRead": 2
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 57
+        }
+      ],
+      "tasks": []
+    },
     {
       "date": "2026-12-19",
       "platforms": [
@@ -44,9 +848,9 @@
           "key": "网易号",
           "name": "网易号",
           "account": "杏仁奶茶",
-          "read": null,
+          "read": 0,
           "cum": null,
-          "status": "unknown"
+          "status": "warn"
         },
         {
           "key": "公众号",
@@ -54,8 +858,7 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": null,
-          "status": "fail",
-          "note": "需登录"
+          "status": "unknown"
         },
         {
           "key": "小红书",
@@ -64,7 +867,7 @@
           "read": null,
           "cum": null,
           "status": "unknown",
-          "prevRead": 20
+          "prevRead": 22
         },
         {
           "key": "知乎",
@@ -145,10 +948,10 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 20,
+          "read": 22,
           "cum": null,
           "status": "ok",
-          "prevRead": 22
+          "prevRead": 25
         },
         {
           "key": "知乎",
@@ -230,10 +1033,10 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 22,
+          "read": 25,
           "cum": null,
           "status": "ok",
-          "prevRead": 169
+          "prevRead": 173
         },
         {
           "key": "知乎",
@@ -315,10 +1118,10 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 169,
+          "read": 173,
           "cum": null,
           "status": "ok",
-          "prevRead": 8
+          "prevRead": 9
         },
         {
           "key": "知乎",
@@ -337,811 +1140,6 @@
           "cum": null,
           "status": "ok",
           "prevRead": 125
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-15",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": 359,
-          "cum": 8979,
-          "status": "ok",
-          "prevRead": 60
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": 169,
-          "cum": 133,
-          "status": "ok",
-          "prevRead": 98
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": 2,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 3
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": 0,
-          "cum": 0,
-          "status": "warn"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": 0,
-          "cum": null,
-          "status": "warn",
-          "prevRead": 0
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 8,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 4
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": 46,
-          "cum": 204,
-          "status": "ok",
-          "prevRead": 18
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 125,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 300
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-14",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": 60,
-          "cum": 8919,
-          "status": "ok",
-          "prevRead": 39
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": 98,
-          "cum": 35,
-          "status": "ok",
-          "prevRead": 32
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": 3,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 0
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": 0,
-          "cum": 0,
-          "status": "warn"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": 0,
-          "cum": null,
-          "status": "warn",
-          "prevRead": 0
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 4,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 23
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": 18,
-          "cum": 122,
-          "status": "ok",
-          "prevRead": 24
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 300,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 114
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-13",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": 39,
-          "cum": 8880,
-          "status": "ok",
-          "prevRead": 21
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": 32,
-          "cum": 3,
-          "status": "ok",
-          "prevRead": 3
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": 0,
-          "cum": null,
-          "status": "warn"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": 0,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": 0,
-          "cum": null,
-          "status": "warn"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 23,
-          "cum": null,
-          "status": "ok"
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": 24,
-          "cum": 34,
-          "status": "ok"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 114,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 1138
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-12",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": 21,
-          "cum": null,
-          "status": "ok"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": 3,
-          "cum": null,
-          "status": "ok"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": null,
-          "cum": null,
-          "status": "unknown",
-          "prevRead": 135
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 1138,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 652
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-11",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 135,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 122
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 652,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 81
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-10",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 122,
-          "cum": null,
-          "status": "ok"
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 81,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 161
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-09",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 161,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 4774
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-08",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": null,
-          "cum": null,
-          "status": "unknown",
-          "prevRead": 27
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 4774,
-          "cum": null,
-          "status": "ok"
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-07",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 27,
-          "cum": null,
-          "status": "ok"
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": null,
-          "cum": null,
-          "status": "unknown",
-          "prevRead": 1049
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-06",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 1049,
-          "cum": null,
-          "status": "ok"
         }
       ],
       "tasks": []
