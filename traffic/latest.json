@@ -1,8 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:50:51+08:00",
+  "updatedAt": "2026-12-30T11:51:17+08:00",
   "generatedBy": "sync_traffic.py",
   "days": [
+    {
+      "date": "2026-12-30",
+      "platforms": [
+        {
+          "key": "头条",
+          "name": "今日头条",
+          "account": "任性的拿铁",
+          "read": 0,
+          "cum": 11806,
+          "status": "warn",
+          "revenueCum": 6.53
+        },
+        {
+          "key": "百家号",
+          "name": "百家号",
+          "account": "杏任奶茶",
+          "read": 27,
+          "cum": 1723,
+          "status": "ok",
+          "revenueCum": 0.0,
+          "prevRead": 28
+        },
+        {
+          "key": "搜狐号",
+          "name": "搜狐号",
+          "account": "奶茶老师聊AI",
+          "read": 0,
+          "cum": null,
+          "status": "warn",
+          "prevRead": 5
+        },
+        {
+          "key": "企鹅号",
+          "name": "企鹅号",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 0,
+          "status": "warn",
+          "revenueCum": 0.0
+        },
+        {
+          "key": "网易号",
+          "name": "网易号",
+          "account": "杏仁奶茶",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 0
+        },
+        {
+          "key": "公众号",
+          "name": "公众号",
+          "account": "杏任奶茶",
+          "read": null,
+          "cum": null,
+          "status": "fail",
+          "note": "需登录"
+        },
+        {
+          "key": "小红书",
+          "name": "小红书",
+          "account": "奶茶老师｜陪娃搭积木",
+          "read": null,
+          "cum": null,
+          "status": "unknown",
+          "prevRead": 9
+        },
+        {
+          "key": "知乎",
+          "name": "知乎",
+          "account": "杏任奶茶",
+          "read": 0,
+          "cum": 1,
+          "status": "warn",
+          "prevRead": 0
+        },
+        {
+          "key": "抖音",
+          "name": "抖音",
+          "account": "杏任奶茶🧋",
+          "read": null,
+          "cum": null,
+          "status": "unknown"
+        }
+      ],
+      "tasks": []
+    },
     {
       "date": "2026-12-29",
       "platforms": [
@@ -20,9 +107,9 @@
           "key": "百家号",
           "name": "百家号",
           "account": "杏任奶茶",
-          "read": null,
-          "cum": 1696,
-          "status": "unknown",
+          "read": 28,
+          "cum": 1723,
+          "status": "ok",
           "revenueCum": 0.0,
           "prevRead": 22
         },
@@ -30,9 +117,9 @@
           "key": "搜狐号",
           "name": "搜狐号",
           "account": "奶茶老师聊AI",
-          "read": null,
+          "read": 5,
           "cum": null,
-          "status": "unknown",
+          "status": "ok",
           "prevRead": 0
         },
         {
@@ -59,24 +146,23 @@
           "account": "杏任奶茶",
           "read": null,
           "cum": null,
-          "status": "fail",
-          "note": "需登录"
+          "status": "unknown"
         },
         {
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 0,
+          "read": 9,
           "cum": null,
-          "status": "warn",
-          "prevRead": 136
+          "status": "ok",
+          "prevRead": 138
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 0,
-          "cum": 2,
+          "cum": 1,
           "status": "warn"
         },
         {
@@ -108,7 +194,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 22,
-          "cum": 1696,
+          "cum": 1723,
           "status": "ok",
           "revenue": 0.0,
           "revenueCum": 0.0
@@ -152,17 +238,17 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 136,
+          "read": 138,
           "cum": null,
           "status": "ok",
-          "prevRead": 2
+          "prevRead": 3
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -193,7 +279,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -236,17 +322,17 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 2,
+          "read": 3,
           "cum": null,
           "status": "ok",
-          "prevRead": 3
+          "prevRead": 4
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -277,7 +363,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -320,17 +406,17 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 3,
+          "read": 4,
           "cum": null,
           "status": "ok",
-          "prevRead": 316
+          "prevRead": 317
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -361,7 +447,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -404,7 +490,7 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 316,
+          "read": 317,
           "cum": null,
           "status": "ok"
         },
@@ -413,7 +499,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -444,7 +530,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -489,14 +575,14 @@
           "read": null,
           "cum": null,
           "status": "unknown",
-          "prevRead": 273
+          "prevRead": 282
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -527,7 +613,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -569,7 +655,7 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 273,
+          "read": 282,
           "cum": null,
           "status": "ok"
         },
@@ -578,7 +664,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -609,7 +695,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -660,7 +746,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -691,7 +777,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -742,7 +828,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown"
         },
         {
@@ -773,7 +859,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 1696,
+          "cum": 1723,
           "status": "unknown",
           "revenueCum": 0.0
         },
@@ -824,7 +910,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": null,
-          "cum": 2,
+          "cum": 1,
           "status": "unknown",
           "prevRead": 2
         },
@@ -858,7 +944,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 60,
-          "cum": 1696,
+          "cum": 1723,
           "status": "ok",
           "revenueCum": 0.0,
           "prevRead": 60
@@ -910,7 +996,7 @@
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 2,
-          "cum": 2,
+          "cum": 1,
           "status": "ok",
           "prevRead": 2
         },
@@ -944,7 +1030,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 60,
-          "cum": 1696,
+          "cum": 1723,
           "status": "ok",
           "revenueCum": 0.0,
           "prevRead": 217
@@ -990,14 +1076,14 @@
           "read": 22,
           "cum": null,
           "status": "ok",
-          "prevRead": 25
+          "prevRead": 26
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 2,
-          "cum": 2,
+          "cum": 1,
           "status": "ok",
           "prevRead": 5
         },
@@ -1031,7 +1117,7 @@
           "name": "百家号",
           "account": "杏任奶茶",
           "read": 217,
-          "cum": 1696,
+          "cum": 1723,
           "status": "ok",
           "revenueCum": 0.0,
           "prevRead": 433
@@ -1075,17 +1161,17 @@
           "key": "小红书",
           "name": "小红书",
           "account": "奶茶老师｜陪娃搭积木",
-          "read": 25,
+          "read": 26,
           "cum": null,
           "status": "ok",
-          "prevRead": 173
+          "prevRead": 174
         },
         {
           "key": "知乎",
           "name": "知乎",
           "account": "杏任奶茶",
           "read": 5,
-          "cum": 2,
+          "cum": 1,
           "status": "ok",
           "prevRead": 44
         },
@@ -1097,94 +1183,6 @@
           "cum": null,
           "status": "ok",
           "prevRead": 1809
-        }
-      ],
-      "tasks": []
-    },
-    {
-      "date": "2026-12-16",
-      "platforms": [
-        {
-          "key": "头条",
-          "name": "今日头条",
-          "account": "任性的拿铁",
-          "read": 5,
-          "cum": 11806,
-          "status": "ok",
-          "revenueCum": 6.53,
-          "prevRead": 359
-        },
-        {
-          "key": "百家号",
-          "name": "百家号",
-          "account": "杏任奶茶",
-          "read": 433,
-          "cum": 1696,
-          "status": "ok",
-          "revenueCum": 0.0,
-          "prevRead": 169
-        },
-        {
-          "key": "搜狐号",
-          "name": "搜狐号",
-          "account": "奶茶老师聊AI",
-          "read": 2,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 2
-        },
-        {
-          "key": "企鹅号",
-          "name": "企鹅号",
-          "account": "杏任奶茶",
-          "read": 0,
-          "cum": 0,
-          "status": "warn",
-          "revenueCum": 0.0
-        },
-        {
-          "key": "网易号",
-          "name": "网易号",
-          "account": "杏仁奶茶",
-          "read": 2,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 0
-        },
-        {
-          "key": "公众号",
-          "name": "公众号",
-          "account": "杏任奶茶",
-          "read": null,
-          "cum": null,
-          "status": "unknown"
-        },
-        {
-          "key": "小红书",
-          "name": "小红书",
-          "account": "奶茶老师｜陪娃搭积木",
-          "read": 173,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 9
-        },
-        {
-          "key": "知乎",
-          "name": "知乎",
-          "account": "杏任奶茶",
-          "read": 44,
-          "cum": 2,
-          "status": "ok",
-          "prevRead": 46
-        },
-        {
-          "key": "抖音",
-          "name": "抖音",
-          "account": "杏任奶茶🧋",
-          "read": 1809,
-          "cum": null,
-          "status": "ok",
-          "prevRead": 125
         }
       ],
       "tasks": []
